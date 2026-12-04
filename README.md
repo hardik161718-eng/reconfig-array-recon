@@ -16,6 +16,10 @@ Ratio | Obs | NN MSE   | NN NMSE  | NN (ms) | MLP MSE  | MLP NMSE | MLP (ms)
   25% |  64 |  0.45183 |   1.1717 |    0.20 |  1.06078 |   2.7508 |    382.5
   50% | 128 |  0.23982 |   0.6219 |    0.23 |  0.42524 |   1.1027 |    385.3
  100% | 256 |  0.00000 |   0.0000 |    0.18 |  0.29728 |   0.7709 |    400.2
+
+
+
+ 
 <img width="790" height="490" alt="nncompare" src="https://github.com/user-attachments/assets/837c21aa-dc3e-450d-bb2d-ce0e015195cf" />
 
 [14]

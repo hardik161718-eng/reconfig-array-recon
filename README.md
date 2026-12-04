@@ -8,9 +8,9 @@
            50% |          128 |      0.384783 |         1.0693 |    393.64
           100% |          256 |      0.285082 |         0.7922 |    420.99
 # Dataset: outputs/multipath_ma_isac_grid.npz | Scenario: 0/199 | Device: cuda
-Grid points: 256 | comm_angle=0.71 rad | sense_angle=3.06 rad | multipath=4
-Ratio | Obs | NN MSE   | NN NMSE  | NN (ms) | MLP MSE  | MLP NMSE | MLP (ms)
-----------------------------------------------------------------------------------
+# Grid points: 256 | comm_angle=0.71 rad | sense_angle=3.06 rad | multipath=4
+# Ratio | Obs | NN MSE   | NN NMSE  | NN (ms) | MLP MSE  | MLP NMSE | MLP (ms)
+# ----------------------------------------------------------------------------------
   10% |  26 |  0.68582 |   1.7785 |   13.02 |  2.25369 |   5.8443 |    396.4
   25% |  64 |  0.45183 |   1.1717 |    0.20 |  1.06078 |   2.7508 |    382.5
   50% | 128 |  0.23982 |   0.6219 |    0.23 |  0.42524 |   1.1027 |    385.3

@@ -36,7 +36,6 @@ plt.grid(True, linestyle=':', alpha=0.6)
 plt.legend()
 plt.tight_layout()
 plt.show()
-<img width="790" height="490" alt="nncompare" src="https://github.com/user-attachments/assets/4c7c7192-30e9-4cce-a3a2-300d73081fce" />
 
 
 

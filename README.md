@@ -17,6 +17,27 @@ Ratio | Obs | NN MSE   | NN NMSE  | NN (ms) | MLP MSE  | MLP NMSE | MLP (ms)
   50% | 128 |  0.23982 |   0.6219 |    0.23 |  0.42524 |   1.1027 |    385.3
  100% | 256 |  0.00000 |   0.0000 |    0.18 |  0.29728 |   0.7709 |    400.2
 
+#Comparison plot
+import matplotlib.pyplot as plt
+
+# Data extracted from the benchmark results
+ratios = ['10%', '25%', '50%', '100%']
+nn_nmse = [1.7785, 1.1717, 0.6219, 0.0000]
+mlp_nmse = [5.8443, 2.7508, 1.1027, 0.7709]
+
+plt.figure(figsize=(8, 5))
+plt.plot(ratios, nn_nmse, marker='o', linestyle='-', linewidth=2, label='Nearest Neighbor Baseline')
+plt.plot(ratios, mlp_nmse, marker='s', linestyle='--', linewidth=2, label='Spatial Field MLP')
+
+plt.title('Reconstruction Quality: Nearest Neighbor vs. Spatial Field MLP')
+plt.xlabel('Sampling Ratio (Observed Points)')
+plt.ylabel('Normalized Mean Squared Error (NMSE)')
+plt.grid(True, linestyle=':', alpha=0.6)
+plt.legend()
+plt.tight_layout()
+plt.show()
+<img width="790" height="490" alt="nncompare" src="https://github.com/user-attachments/assets/4c7c7192-30e9-4cce-a3a2-300d73081fce" />
+
 
 
  

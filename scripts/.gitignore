@@ -1,7 +1,3 @@
-*.npz, *.pt, *.pth, *.ckpt, outputs/, data/, __pycache__/
-
-# Add .gitignore to exclude datasets, checkpoints, and outputs
-
 # Simulation datasets & archives
 *.npz
 *.h5

@@ -17,10 +17,13 @@ Ratio | Obs | NN MSE   | NN NMSE  | NN (ms) | MLP MSE  | MLP NMSE | MLP (ms)
   50% | 128 |  0.23982 |   0.6219 |    0.23 |  0.42524 |   1.1027 |    385.3
  100% | 256 |  0.00000 |   0.0000 |    0.18 |  0.29728 |   0.7709 |    400.2
 
-#Comparison plot
+
+
+
+
+# Comparison plot
 import matplotlib.pyplot as plt
 
-# Data extracted from the benchmark results
 ratios = ['10%', '25%', '50%', '100%']
 nn_nmse = [1.7785, 1.1717, 0.6219, 0.0000]
 mlp_nmse = [5.8443, 2.7508, 1.1027, 0.7709]

@@ -1,0 +1,1 @@
+*.npz, *.pt, *.pth, *.ckpt, outputs/, data/, __pycache__/

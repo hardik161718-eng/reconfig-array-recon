@@ -1,1 +1,27 @@
 *.npz, *.pt, *.pth, *.ckpt, outputs/, data/, __pycache__/
+
+# Add .gitignore to exclude datasets, checkpoints, and outputs
+
+# Simulation datasets & archives
+*.npz
+*.h5
+*.hdf5
+*.mat
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local outputs, data folders & caches
+data/
+outputs/
+runs/
+wandb/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & secrets
+.env
